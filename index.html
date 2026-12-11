@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Déchèteries par département, 2009–2021</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Tonnages collectés en déchèterie par département</h1>
+<div class="controles">
+  <label>Type de déchet <select id="type"></select></label>
+  <label>Année : <strong id="annee-label">2009</strong>
+    <input id="slider" type="range" value="0" min="0" max="6" step="1">
+  </label>
+</div>
+<p id="message">Chargement…</p>
+<svg id="legende" viewBox="0 0 340 50"></svg>
+<svg id="carte" viewBox="0 0 600 560" role="img" aria-label="Carte choroplèthe des tonnages"></svg>
+<p>Source : ADEME, SINOE. Gris : donnée absente.</p>
+<div id="tooltip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

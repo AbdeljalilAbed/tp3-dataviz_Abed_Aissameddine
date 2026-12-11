@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 1rem; color: #17302a; background: #fff; }
+h1 { font-size: 1.5rem; }
+.controles { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: end; }
+#slider, select { display: block; width: 280px; max-width: 100%; margin-top: .3rem; }
+#carte, #legende { width: 100%; height: auto; }
+#legende { max-width: 340px; }
+path.dept { stroke: #fff; stroke-width: .7; }
+path.dept:hover { stroke: #000; stroke-width: 1.5; }
+#tooltip { position: absolute; opacity: 0; pointer-events: none; background: #17302a; color: #fff; padding: .4rem .6rem; border-radius: 4px; font-size: .85rem; }
